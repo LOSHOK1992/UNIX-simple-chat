@@ -1,0 +1,5 @@
+chatserver
+client_cli
+client_ncurses
+received_*
+*.o
